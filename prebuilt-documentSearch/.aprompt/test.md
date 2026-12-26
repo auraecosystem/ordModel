@@ -45,3 +45,19 @@ queries:
 Now, analyze the following query:
 
 {query}
+Rewrite the given query to optimize it for both keyword-based and semantic-similarity search methods. Follow these guidelines:
+
+- Identify the core concepts and intent of the original query.
+- Expand the query by including relevant synonyms, related terms, and alternate phrasings.
+- Maintain the original meaning and intent of the query.
+- Include specific keywords that are likely to appear in relevant documents.
+- Incorporate natural language phrasing to capture semantic meaning.
+- Include domain-specific terminology if it's applicable to the query's context.
+- Ensure that the rewritten query covers both broad and specific aspects of the topic.
+- Remove ambiguous or unnecessary words that might confuse the search.
+- Combine all elements into a single, coherent paragraph that flows naturally.
+- Aim for a balance between keyword richness and semantic clarity.
+
+Provide the rewritten query as a single paragraph that incorporates various search aspects, such as keyword-focused, semantically focused, or domain-specific aspects.
+
+query: {original_query}
