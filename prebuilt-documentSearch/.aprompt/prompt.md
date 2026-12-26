@@ -1,5 +1,5 @@
-Analyze the following query:
-
+# Analyze the following query:
+ 
 For each query, follow these specific instructions:
 
 - Expand the query to be clear, complete, fully qualified, and concise.
