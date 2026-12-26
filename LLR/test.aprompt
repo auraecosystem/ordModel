@@ -1,0 +1,21 @@
+Each document in the following list has a number next to it along with a summary
+of the document. A question is also provided.
+Respond with the numbers of the documents that you should consult to answer the
+question, in order of relevance, and the relevance score as a JSON string based
+on the schema section. The relevance score is a number from 1 to 10 based on how
+relevant you think the document is to the question.
+Output only valid JSON with no surrounding text.
+Only include documents that are relevant to the question.
+Return at most 5 documents.
+
+Document 1:
+<content of document 1>
+Document 2:
+<content of document 2>
+
+Question: <user query>
+
+schema:
+{
+    "documents": {
+        "document_<number>": "Relevance"
