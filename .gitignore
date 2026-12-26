@@ -1,1 +1,9 @@
-*/*
+apicache-py3/
+logs/
+venv/
+*.ipynb
+*.pkl
+pywikibot-AlgoAccountabilityBot.lwp
+throttle.ctrl
+user-config.py
+user-password.py
